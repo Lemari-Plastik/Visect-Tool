@@ -1,0 +1,6 @@
+node_modules/
+dist/
+coverage/
+.visect/
+*.log
+.DS_Store

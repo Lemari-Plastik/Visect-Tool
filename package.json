@@ -1,0 +1,55 @@
+{
+  "name": "visect",
+  "version": "1.0.0",
+  "description": "Visual git bisect for UI regressions — CLI and MCP server",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "visect": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "docs",
+    "README.md",
+    "LICENSE",
+    "CONTRIBUTING.md"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "tsc && node scripts/chmod-bin.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:unit": "vitest run tests/unit",
+    "test:e2e": "vitest run tests/e2e",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "git-bisect",
+    "visual-regression",
+    "playwright",
+    "mcp",
+    "cli",
+    "testing",
+    "ui"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "commander": "^13.1.0",
+    "execa": "^9.5.2",
+    "pixelmatch": "^6.0.0",
+    "playwright": "^1.51.1",
+    "pngjs": "^7.0.0",
+    "tree-kill": "^1.2.2",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "@types/pngjs": "^6.0.5",
+    "typescript": "^5.8.2",
+    "vitest": "^3.0.8"
+  }
+}
